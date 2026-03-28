@@ -1,0 +1,23 @@
+{
+  "Blinkit": {
+    "url": "https://blinkit.com/s/?q=milk",
+    "bot_block": false,
+    "html_length": 138291,
+    "title": "Buy milk Online | blinkit",
+    "snippet": "<!DOCTYPE html><html class=\"no-js\" lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1,user-scalable=0\"><script type=\"text/javascript\" async=\"\" src=\"https://www.googletagmanager.com/gtag/js?id=G-DDJ0134H6Z&amp;cx=c&amp;_slc=1\"></script><script src=\"https://connect.facebook.net/signals/config/1685726148383397?v=2.9.285&amp;r=stable&amp;domain=blinkit.com&amp;hme=12c8cdc903a327d6c396005880a21a0a6c955fe6b6fb47b10c9022424ec9b3ee&amp"
+  },
+  "BigBasket": {
+    "url": "https://www.bigbasket.com/ps/?q=milk&nc=as&sort=pricelth",
+    "bot_block": true,
+    "html_length": 299,
+    "title": "Access Denied",
+    "snippet": "<html><head>\n<title>Access Denied</title>\n</head><body>\n<h1>Access Denied</h1>\n \nYou don't have permission to access \"http://www.bigbasket.com/ps/?\" on this server.<p>\nReference #18.577056b8.1774678093.5a3f24d8\n</p><p>https://errors.edgesuite.net/18.577056b8.1774678093.5a3f24d8</p>\n\n\n</body></html>"
+  },
+  "Swiggy": {
+    "url": "https://www.swiggy.com/instamart/search?query=milk",
+    "bot_block": false,
+    "html_length": 107534,
+    "title": "Instamart",
+    "snippet": "<!DOCTYPE html><html lang=\"en\" class=\"web fonts-loaded\" style=\"--special_positive: #0050FF; --primary: #0050FF; --primary_Sub: #EEF6FF; --secondary: #A4FFFD; --positive: #00A16C; --positive_Sub: #DDFBEF; --primary_Accent: #5134B6; --highlight: #D07D00; --highlight_Sub: #FFF0CD; --negative: #FA3C5A; --negative_Sub: #FFECEF; --background_Secondary: #F0F0F5; --IM_Primary: #9E1E62; --swiggy_One: #F15C52; --rain: #6541E4; --rain_Sub: #EEE9FF; --divider: rgba(2, 6, 12, 0.15); --border_Primary: rgba(2,"
+  }
+}
